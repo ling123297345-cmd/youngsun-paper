@@ -17,8 +17,10 @@ import { glueFlapArticle20261124 } from "./blogGlueFlap20261124.js";
 import { yogurtArticle20261125 } from "./blogYogurt20261125.js";
 import { voidFillArticle20261126 } from "./blogVoidFill20261126.js";
 import { traceabilityArticle20261127 } from "./blogTraceability20261127.js";
+import { metallicSortingArticle20261130 } from "./blogMetallicSorting20261130.js";
 
 export const dailyBlogPosts = [
+  metallicSortingArticle20261130,
   traceabilityArticle20261127,
   voidFillArticle20261126,
   yogurtArticle20261125,
